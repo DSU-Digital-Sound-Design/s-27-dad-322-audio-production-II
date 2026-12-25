@@ -1,0 +1,115 @@
+baseURL = "https://dsu-digital-sound-design.github.io/s-27-dad-322-audio-production-II/"
+languageCode = "en-us"
+title = "DAD 322: Audio Production II"
+enableRobotsTXT = true
+
+# Console renders the course pages; reveal-hugo renders the lecture decks.
+# Order matters: Console is listed first so its templates win for HTML output,
+# while reveal-hugo's *.reveal.html templates win for the Reveal output format.
+theme = ["t-console-theme", "reveal-hugo"]
+
+[outputFormats.Reveal]
+  baseName = "index"
+  mediaType = "text/html"
+  isHTML = true
+
+[params]
+  accent = "#ff6b6b"
+  description = "Multitrack recording, editing, mixing and mastering in Reaper."
+
+  [params.reveal_hugo]
+  custom_theme = "reveal-console.css"
+  transition = "fade"
+  slide_number = true
+
+  [params.course]
+    code = "DAD 322"
+    title = "Audio Production II"
+    term = "Spring 2027"
+    meeting = "MWF 11:00–11:50"
+    instructor = "Tate Carson"
+    final = "Wednesday, May 5 · 10:30 AM–12:30 PM"
+
+  [params.schedule]
+    # Monday of week 1. DSU Spring 2027 classes begin Jan 11.
+    start = "2027-01-11"
+    filterPlaceholder = 'filter — try "delay" or "due"'
+
+    # This course's tags. Setting these replaces the theme defaults.
+    [[params.schedule.tags]]
+      id = "slides"
+      label = "Slides"
+      color = "#6ec1ff"
+    [[params.schedule.tags]]
+      id = "video"
+      label = "Videos"
+      color = "#5cffd6"
+    [[params.schedule.tags]]
+      id = "reading"
+      label = "Readings"
+      color = "#c58cff"
+    [[params.schedule.tags]]
+      id = "lab"
+      label = "Labs"
+      color = "#ffc85c"
+    [[params.schedule.tags]]
+      id = "project"
+      label = "Projects"
+      color = "#b6ff5c"
+    [[params.schedule.tags]]
+      id = "due"
+      label = "Due"
+      color = "#ff6b6b"
+    [[params.schedule.tags]]
+      id = "off"
+      label = "No class"
+      color = "#7d8a7a"
+      skip = true
+
+  [[params.facts]]
+    key = "Meets"
+    value = "MWF 11:00–11:50"
+  [[params.facts]]
+    key = "Room"
+    value = "TCB 209"
+  [[params.facts]]
+    key = "Instructor"
+    value = "Tate Carson"
+  [[params.facts]]
+    key = "Credits"
+    value = "3"
+  [[params.facts]]
+    key = "Prerequisites"
+    value = "DAD 222 and MUS 204"
+  [[params.facts]]
+    key = "Software"
+    value = "REAPER and free plugins"
+  [[params.facts]]
+    key = "Grading"
+    value = "Mixing projects 30% · Recording project 30% · Teach a lesson 20% · Attendance & participation 20%"
+
+[[menus.main]]
+  name = "schedule"
+  pageRef = "/schedule"
+  weight = 10
+[[menus.main]]
+  name = "projects"
+  pageRef = "/projects"
+  weight = 20
+[[menus.main]]
+  name = "syllabus"
+  pageRef = "/syllabus"
+  weight = 30
+[[menus.main]]
+  name = "resources"
+  pageRef = "/resources"
+  weight = 40
+
+[markup.goldmark.renderer]
+  # Lecture decks contain raw HTML (iframes, embeds).
+  unsafe = true
+
+[markup.tableOfContents]
+  ordered = false
+  startLevel = 1
+  endLevel = 2
