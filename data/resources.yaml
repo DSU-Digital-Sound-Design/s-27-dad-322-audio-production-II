@@ -1,0 +1,48 @@
+groups:
+  - group: Course and studio
+    items:
+      - name: DSU Library
+        url: "https://library.dsu.edu"
+        desc: "All three textbooks are available here."
+      - name: Charm Studios documentation
+        url: "https://sites.google.com/view/charmstudios/studio-documentation"
+        desc: "Signal flow, patchbay and console notes."
+  - group: Mixing
+    items:
+      - name: Mixing Secrets for the Small Studio
+        url: "https://cambridge-mt.com/ms/"
+        desc: "Mike Senior's companion site, with listening examples by chapter."
+      - name: Cambridge multitrack library
+        url: "https://cambridge-mt.com/ms/mtk/"
+        desc: "Free multitracks to practice on."
+      - name: Sound on Sound
+        url: "https://www.soundonsound.com/"
+        desc: "Technique articles and gear reviews."
+      - name: TapeOp
+        url: "https://tapeop.com/"
+        desc: "Interviews with engineers and producers."
+      - name: Pensado's Place
+        url: "https://www.pensadosplace.tv/"
+        desc: "Mixing interviews and demonstrations."
+  - group: Reaper
+    items:
+      - name: REAPER
+        url: "https://www.reaper.fm/"
+        desc: "The DAW we use."
+      - name: REAPER user guide
+        url: "https://www.reaper.fm/userguide.php"
+        desc: "The official manual."
+      - name: SWS extension
+        url: "https://www.sws-extension.org/"
+        desc: "Needed for tempo mapping and snapshots."
+      - name: REAPER Mania
+        url: "https://www.youtube.com/@REAPERMania"
+        desc: "Video tutorials."
+      - name: REAPER forums
+        url: "https://forum.cockos.com/forumdisplay.php?f=20"
+        desc: "Search before you post."
+  - group: Monitoring
+    items:
+      - name: Presonus Monitor Station manual
+        url: "https://pae-web.presonusmusic.com/downloads/products/pdf/MonitorStation_OwnersManual_EN.pdf"
+        desc: "Reference for the monitor controller."
